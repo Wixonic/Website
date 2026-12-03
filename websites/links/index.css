@@ -1,5 +1,9 @@
 body {
 	overflow: hidden;
+
+	background-image: url("{{ path.assets }}/raw/image/background.webp");
+	background-repeat: repeat;
+	background-size: 1024px;
 }
 
 main {
