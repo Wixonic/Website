@@ -125,7 +125,7 @@ export default (config) => {
 
 		server: {
 			default: "http://127.0.0.1:1200",
-			flow: "http://127.0.0.1:1201"
+			flow: "http://127.0.0.1:3073"
 		}
 	} : {
 		root: "https://wixonic.fr",
@@ -176,6 +176,7 @@ export default (config) => {
 	]) config.addPassthroughCopy(`websites/**/*.${extension}`);
 
 	config.addPassthroughCopy("websites/**/robots.txt");
+	config.addPassthroughCopy({ "websites/flow/.well-known": "flow/.well-known" });
 
 	// --- Global data ---
 	config.addGlobalData("path", pathConfig);
@@ -214,6 +215,8 @@ export default (config) => {
 			if (siteEntryPoints.length > 0) {
 				await esbuild.build({
 					...esbuildOptions,
+					// FLow imports npm packages (matrix-js-sdk): bare specifiers cannot be served unbundled in clear mode, always bundle it.
+					...(siteName === "flow" ? { bundle: true } : {}),
 					entryPoints: siteEntryPoints,
 					outdir: `build/${siteName}`,
 					outbase: siteDirectory
@@ -238,6 +241,13 @@ export default (config) => {
 			await fsp.copyFile("build/.generated/404/index.html", `build/${siteName}/404.html`);
 			await fsp.copyFile("build/404.css", `build/${siteName}/404.css`);
 		}
+
+		// FLow: rust-crypto WASM loaded by matrix-js-sdk at runtime from /app/pkg/. Copied from FLow's installed dependencies (lockfile-pinned) so no 7 MB binary lives in either repo.
+		await fsp.mkdir("build/flow/app/pkg", { recursive: true });
+		await fsp.copyFile(
+			"../FLow/src/node_modules/@matrix-org/matrix-sdk-crypto-wasm/pkg/matrix_sdk_crypto_wasm_bg.wasm",
+			"build/flow/app/pkg/matrix_sdk_crypto_wasm_bg.wasm"
+		);
 
 		await fsp.rm("websites/.generated", { recursive: true, force: true });
 	});
