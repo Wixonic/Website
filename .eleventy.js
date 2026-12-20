@@ -166,7 +166,7 @@ export default (config) => {
 	// --- Passthrough ---
 	for (const extension of [
 		"svg", "png", "webp", "ico",
-		"webm", "mov",
+		"webm", "mov", "mp4",
 		"mp3",
 		"woff2",
 		"json",
