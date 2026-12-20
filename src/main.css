@@ -3,6 +3,7 @@
 @import url("/style/footer.css");
 @import url("/style/header.css");
 @import url("/style/link.css");
+@import url("/style/loader.css");
 
 body {
 	/* COLORS */
