@@ -1,10 +1,12 @@
-Wixonic Non-Commercial License
+Wixonic Non-Commercial License with Icons
 
-Copyright (c) 2022-2026 Wixonic <contact[at]wixonic.fr> (https://wixonic.fr)
+Copyright (c) 2022-2027 Wixonic <contact[at]wixonic.fr> (https://wixonic.fr)
+
+This Work is licensed under the Wixonic Non-Commercial License below, except for third-party icon assets listed in Section C, which remain under their own license terms.
 
 A. Definitions
 
-- "Work": Refers to the software, associated documentation, and any creative content, including but not limited to text, images, videos, audios, or other materials.
+- "Work": Refers to the software, associated documentation, and any creative content, including but not limited to text, images, videos, audios, or other materials, excluding third-party assets identified in Section C.
 - "Non-Commercial Use": Refers to any use of the Work that is not intended or directed towards commercial advantage or monetary compensation.
 - "Attribution": Refers to the act of giving credit to the original author(s) of the Work by including their name(s), a link to this license, and an indication of any modifications made.
 - "Share-Alike": Refers to the requirement that any derivative works based on the original Work must be distributed under the same license terms as this Wixonic License.
@@ -26,8 +28,36 @@ Permission is hereby granted to any person obtaining a copy of the Work to use, 
     - Any form of political campaigning or propaganda.
     - Any other purpose that could reasonably be considered harmful, unethical, or in violation of applicable Laws.
 
-  5. Inclusion of License: A copy of this license must be included with all substantial portions of the Work, whether in original or modified form.
+  5. Inclusion of License: A copy of this license, including the third-party notice in Section C, must be included with all substantial portions of the Work, whether in original or modified form.
 
   6. License Negotiation: Specific permissions beyond the scope of this license, including commercial use, may be negotiated by contacting the copyright holder at contact[at]wixonic.fr.
 
   7. Warranty Disclaimer: The Work is provided "as is", without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and non-infringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the Work or the use or other dealings in the Work.
+
+C. Third-Party Notices
+
+Phosphor Icons (https://phosphoricons.com/)
+
+- Authors: Helena Zhang (https://www.helenazhang.com), Tobias Fried (https://tobiasfried.com) and Phosphor Icons contributors (https://github.com/phosphor-icons)
+- Used in: src/script/icons.js
+- License: MIT License (https://github.com/phosphor-icons/homepage/blob/master/LICENSE)
+
+Copyright (c) 2020 Phosphor Icons
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

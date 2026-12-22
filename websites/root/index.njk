@@ -4,6 +4,8 @@ title: Homepage | Wixonic
 description: Learn more about me, my art, my projects, my plans, and more!
 styles:
 - index.css
+scripts:
+- index.js
 ---
 
 <header>
@@ -14,7 +16,30 @@ styles:
 
 <main>
 
+	<iframe class="flow" src="{{ path.flow }}/embed/full/@Wixonic" title="FLow feed for @Wixonic"></iframe>
 
+	<aside class="logs" aria-label="Live logs">
+
+		<div class="logs-header">
+
+			<span class="logs-title">Logs</span>
+
+			<span class="logs-status">
+
+				<span class="logs-indicator" aria-hidden="true"></span>
+				<span class="logs-watching">- watching</span>
+
+			</span>
+
+		</div>
+
+		<div class="logs-list" role="log" aria-live="polite" aria-relevant="additions">
+
+			<p class="logs-empty">Waiting for events...</p>
+
+		</div>
+
+	</aside>
 
 </main>
 

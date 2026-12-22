@@ -2,6 +2,9 @@
 layout: main.njk
 title: Licenses | Wixonic
 description: All Wixonic's licenses and their variations are listed here.
+styles:
+- /license/license.css
+- index.css
 ---
 
 <header>
@@ -12,13 +15,62 @@ description: All Wixonic's licenses and their variations are listed here.
 
 <main>
 
-	<h1>Licenses</h1>
+	<section class="license-hero">
 
-	<ul>
+		<nav class="license-breadcrumb" aria-label="Breadcrumb">
+			<span class="breadcrumb-sep" aria-hidden="true">/</span>
+			<span aria-current="page">license</span>
+			<span class="breadcrumb-sep" aria-hidden="true">/</span>
+		</nav>
 
-		<li><a href="/license/nc/">Non-Commercial License</a></li>
+		<h1>Licenses</h1>
 
-	</ul>
+		<p class="license-subtitle">All Wixonic's licenses and their variations are listed here.</p>
+
+	</section>
+
+	<section class="license-grid" aria-label="Available licenses">
+
+		<a class="license-card unlink" href="/license/by-nc-sa/">
+
+			<div class="license-badges">
+				<span class="license-badge">by</span>
+				<span class="license-badge">nc</span>
+				<span class="license-badge">sa</span>
+			</div>
+
+			<h2>Non-Commercial License</h2>
+
+			<p>Use, copy, modify, and distribute freely for non-commercial purposes under attribution and share-alike terms.</p>
+
+			<span class="license-card-footer">Read license</span>
+
+		</a>
+
+		<a class="license-card unlink" href="/license/by-nc-sa-icons/">
+
+			<div class="license-badges">
+				<span class="license-badge">by</span>
+				<span class="license-badge">nc</span>
+				<span class="license-badge">sa</span>
+				<span class="license-badge">icons</span>
+			</div>
+
+			<h2>Non-Commercial License with Icons</h2>
+
+			<p>Non-Commercial License combined with the third-party notice and MIT License terms for Phosphor Icons.</p>
+
+			<span class="license-card-footer">Read license</span>
+
+		</a>
+
+	</section>
+
+	<a href="/contact/" class="license-callout unlink">
+
+		<p>Need commercial terms or permissions beyond these licenses? Contact us.</p>
+
+	</a>
 
 </main>
 

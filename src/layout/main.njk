@@ -40,18 +40,6 @@
 			window.path = {{ path | json | safe }};
 		</script>
 
-		{% if loader %}
-		<script>
-			window.loaderConfig = {{ loader | resolvePaths | json | safe }};
-		</script>
-		{% endif %}
-
-		{% if animations %}
-		<script>
-			window.pageAnimations = {{ animations | resolvePaths | json | safe }};
-		</script>
-		{% endif %}
-
 		<link rel="stylesheet" href="/main.css" />
 		<script defer type="module" src="/main.js"></script>
 
@@ -69,7 +57,7 @@
 
 	</head>
 
-	<body{% if loader !==false %} class="is-loading" {% endif %}>
+	<body>
 
 		<noscript class="fullscreen">
 
@@ -99,19 +87,8 @@
 
 		</div>
 
-		{% if loader !== false %}
-		<div id="loader" class="fullscreen">
-
-			<div id="loader-stage">
-				<img id="loader-frame" data-animator-frame{% if loader and loader.frame %} src="{{ loader.frame | resolvePaths | escape }}" {% endif %} alt="{% if loader and loader.frameAlt %}{{ loader.frameAlt | escape }}{% endif %}" />
-				<span id="loader-accessibility" role="status" aria-live="polite">{% if loader and loader.accessibilityLabel %}{{ loader.accessibilityLabel | escape }}{% else %}Accessibility mode{% endif %}</span>
-			</div>
-
-		</div>
-		{% endif %}
-
 		{{ content | safe }}
 
-		</body>
+	</body>
 
 </html>

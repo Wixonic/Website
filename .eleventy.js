@@ -67,30 +67,18 @@ const listWebsites = async () => {
 	return websites;
 };
 
-const replacePathTokens = (value, pathConfig) => {
-	if (typeof value === "string") {
-		return value.replace(/{{\s*path\.([\w.]+)\s*}}/g, (match, keyPath) => {
-			const resolved = keyPath.split(".").reduce((currentValue, key) => currentValue?.[key], pathConfig);
-			return resolved === undefined ? match : resolved;
-		});
-	}
-	if (Array.isArray(value)) return value.map((item) => replacePathTokens(item, pathConfig));
-	if (value && typeof value === "object") {
-		const out = {};
-		for (const [key, entry] of Object.entries(value)) {
-			out[key] = replacePathTokens(entry, pathConfig);
-		}
-		return out;
-	}
-	return value;
-};
-
 const createPathTokenPlugin = (pathConfig) => ({
 	name: "replace-path-tokens",
 	setup(build) {
 		build.onLoad({ filter: /\.(css|js)$/ }, async (args) => {
 			const source = await fsp.readFile(args.path, "utf8");
-			const contents = replacePathTokens(source, pathConfig);
+			const contents = source.replace(/{{\s*path\.([\w.]+)\s*}}/g, (match, keyPath) => {
+				const value = keyPath.split(".").reduce((currentValue, key) => currentValue?.[key], pathConfig);
+
+				if (value === undefined) return match;
+
+				return value;
+			});
 
 			return {
 				contents,
@@ -190,21 +178,11 @@ export default (config) => {
 	config.addPassthroughCopy("websites/**/robots.txt");
 	config.addPassthroughCopy({ "websites/flow/.well-known": "flow/.well-known" });
 
-	const loaderConfig = {
-		frame: null,
-		frameAlt: "",
-		accessibilityLabel: "Accessibility mode",
-		dismissOnComplete: true,
-		sources: []
-	};
-
 	// --- Global data ---
 	config.addGlobalData("path", pathConfig);
-	config.addGlobalData("loader", loaderConfig);
 
 	// --- Filters ---
 	config.addFilter("json", (value) => JSON.stringify(value));
-	config.addFilter("resolvePaths", (value) => replacePathTokens(value, pathConfig));
 
 	// --- ESBuild ---
 	config.on("eleventy.before", async () => {
