@@ -14,7 +14,9 @@ header .root {
 	width: fit-content;
 	height: 2rem;
 
-	overflow: hidden;
+	cursor: pointer;
+
+	overflow: clip;
 
 	padding: 0.5rem 0;
 }
@@ -24,12 +26,16 @@ header .root .logo {
 	height: 2rem;
 }
 
-header .root .text {
-	height: 6rem;
+header .root .wordmark {
+	font-family: var(--wordmark-font-family);
+	font-size: 1.5rem;
+	font-weight: 600;
+	letter-spacing: 0.05em;
+	line-height: 1;
 }
 
 @media (max-width: 45rem) {
-	header .root .text {
+	header .root .wordmark {
 		display: none;
 	}
 }

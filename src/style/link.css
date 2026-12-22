@@ -1,3 +1,7 @@
+a.unlink {
+	text-decoration: none;
+}
+
 a:not(.unlink):not(.button),
 .a {
 	text-decoration: none;

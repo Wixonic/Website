@@ -1,7 +1,24 @@
 {
 	"/font/OpenSans/italic.woff2": "/raw/font/OpenSans.index.json",
 	"/font/OpenSans/regular.woff2": "/raw/font/OpenSans.index.json",
-	"/font/RamettoOne/regular.woff2": "/raw/font/RamettoOne.index.json",
+	"/font/Tomorrow/black-italic.woff2": "/raw/font/Tomorrow.index.json",
+	"/font/Tomorrow/black.woff2": "/raw/font/Tomorrow.index.json",
+	"/font/Tomorrow/bold-italic.woff2": "/raw/font/Tomorrow.index.json",
+	"/font/Tomorrow/bold.woff2": "/raw/font/Tomorrow.index.json",
+	"/font/Tomorrow/extra-bold-italic.woff2": "/raw/font/Tomorrow.index.json",
+	"/font/Tomorrow/extra-bold.woff2": "/raw/font/Tomorrow.index.json",
+	"/font/Tomorrow/extra-light-italic.woff2": "/raw/font/Tomorrow.index.json",
+	"/font/Tomorrow/extra-light.woff2": "/raw/font/Tomorrow.index.json",
+	"/font/Tomorrow/italic.woff2": "/raw/font/Tomorrow.index.json",
+	"/font/Tomorrow/light-italic.woff2": "/raw/font/Tomorrow.index.json",
+	"/font/Tomorrow/light.woff2": "/raw/font/Tomorrow.index.json",
+	"/font/Tomorrow/medium-italic.woff2": "/raw/font/Tomorrow.index.json",
+	"/font/Tomorrow/medium.woff2": "/raw/font/Tomorrow.index.json",
+	"/font/Tomorrow/regular.woff2": "/raw/font/Tomorrow.index.json",
+	"/font/Tomorrow/semi-bold-italic.woff2": "/raw/font/Tomorrow.index.json",
+	"/font/Tomorrow/semi-bold.woff2": "/raw/font/Tomorrow.index.json",
+	"/font/Tomorrow/thin-italic.woff2": "/raw/font/Tomorrow.index.json",
+	"/font/Tomorrow/thin.woff2": "/raw/font/Tomorrow.index.json",
 	"/icon/blender_community_badge.svg": "/raw/icon/blender_community_badge.index.json",
 	"/icon/discord.svg": "/raw/icon/discord.index.json",
 	"/icon/github.svg": "/raw/icon/github.index.json",
@@ -13,6 +30,5 @@
 	"/icon/tiktok.svg": "/raw/icon/tiktok.index.json",
 	"/icon/twitch.svg": "/raw/icon/twitch.index.json",
 	"/icon/wakatime.svg": "/raw/icon/wakatime.index.json",
-	"/icon/youtube.svg": "/raw/icon/youtube.index.json",
-	"/image/background.webp": "/raw/image/background.index.json"
+	"/icon/youtube.svg": "/raw/icon/youtube.index.json"
 }

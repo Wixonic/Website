@@ -19,16 +19,6 @@
 }
 
 @font-face {
-	font-family: "Rametto One";
-
-	font-display: swap;
-	font-style: normal;
-
-	src: local("Rametto One"),
-	url("{{ path.assets }}/raw/font/RamettoOne/regular.woff2") format("woff2");
-}
-
-@font-face {
 	font-family: "VT323";
 
 	font-display: swap;
@@ -38,6 +28,204 @@
 	url("{{ path.assets }}/raw/font/VT323/regular.woff2") format("woff2");
 }
 
+@font-face {
+	font-family: "Tomorrow";
+
+	font-display: swap;
+	font-style: normal;
+	font-weight: 250;
+
+	src: local("Tomorrow Thin"),
+	url("{{ path.assets }}/raw/font/Tomorrow/thin.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Tomorrow";
+
+	font-display: swap;
+	font-style: italic;
+	font-weight: 250;
+
+	src: local("Tomorrow Thin Italic"),
+	url("{{ path.assets }}/raw/font/Tomorrow/thin-italic.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Tomorrow";
+
+	font-display: swap;
+	font-style: normal;
+	font-weight: 275;
+
+	src: local("Tomorrow ExtraLight"),
+	url("{{ path.assets }}/raw/font/Tomorrow/extra-light.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Tomorrow";
+
+	font-display: swap;
+	font-style: italic;
+	font-weight: 275;
+
+	src: local("Tomorrow ExtraLight Italic"),
+	url("{{ path.assets }}/raw/font/Tomorrow/extra-light-italic.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Tomorrow";
+
+	font-display: swap;
+	font-style: normal;
+	font-weight: 300;
+
+	src: local("Tomorrow Light"),
+	url("{{ path.assets }}/raw/font/Tomorrow/light.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Tomorrow";
+
+	font-display: swap;
+	font-style: italic;
+	font-weight: 300;
+
+	src: local("Tomorrow Light Italic"),
+	url("{{ path.assets }}/raw/font/Tomorrow/light-italic.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Tomorrow";
+
+	font-display: swap;
+	font-style: normal;
+	font-weight: 400;
+
+	src: local("Tomorrow Regular"),
+	url("{{ path.assets }}/raw/font/Tomorrow/regular.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Tomorrow";
+
+	font-display: swap;
+	font-style: italic;
+	font-weight: 400;
+
+	src: local("Tomorrow Italic"),
+	url("{{ path.assets }}/raw/font/Tomorrow/italic.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Tomorrow";
+
+	font-display: swap;
+	font-style: normal;
+	font-weight: 500;
+
+	src: local("Tomorrow Medium"),
+	url("{{ path.assets }}/raw/font/Tomorrow/medium.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Tomorrow";
+
+	font-display: swap;
+	font-style: italic;
+	font-weight: 500;
+
+	src: local("Tomorrow Medium Italic"),
+	url("{{ path.assets }}/raw/font/Tomorrow/medium-italic.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Tomorrow";
+
+	font-display: swap;
+	font-style: normal;
+	font-weight: 600;
+
+	src: local("Tomorrow SemiBold"),
+	url("{{ path.assets }}/raw/font/Tomorrow/semi-bold.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Tomorrow";
+
+	font-display: swap;
+	font-style: italic;
+	font-weight: 600;
+
+	src: local("Tomorrow SemiBold Italic"),
+	url("{{ path.assets }}/raw/font/Tomorrow/semi-bold-italic.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Tomorrow";
+
+	font-display: swap;
+	font-style: normal;
+	font-weight: 700;
+
+	src: local("Tomorrow Bold"),
+	url("{{ path.assets }}/raw/font/Tomorrow/bold.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Tomorrow";
+
+	font-display: swap;
+	font-style: italic;
+	font-weight: 700;
+
+	src: local("Tomorrow Bold Italic"),
+	url("{{ path.assets }}/raw/font/Tomorrow/bold-italic.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Tomorrow";
+
+	font-display: swap;
+	font-style: normal;
+	font-weight: 800;
+
+	src: local("Tomorrow ExtraBold"),
+	url("{{ path.assets }}/raw/font/Tomorrow/extra-bold.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Tomorrow";
+
+	font-display: swap;
+	font-style: italic;
+	font-weight: 800;
+
+	src: local("Tomorrow ExtraBold Italic"),
+	url("{{ path.assets }}/raw/font/Tomorrow/extra-bold-italic.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Tomorrow";
+
+	font-display: swap;
+	font-style: normal;
+	font-weight: 900;
+
+	src: local("Tomorrow Black"),
+	url("{{ path.assets }}/raw/font/Tomorrow/black.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Tomorrow";
+
+	font-display: swap;
+	font-style: italic;
+	font-weight: 900;
+
+	src: local("Tomorrow Black Italic"),
+	url("{{ path.assets }}/raw/font/Tomorrow/black-italic.woff2") format("woff2");
+}
+
 h1,
 h2 {
 	margin-bottom: 0.5rem;
@@ -45,7 +233,7 @@ h2 {
 
 h1 {
 	color: hsl(var(--theme));
-	font-family: var(--title-font-family);
+	font-family: var(--wordmark-font-family);
 	font-size: 2.5rem;
 
 	margin-top: 2rem;

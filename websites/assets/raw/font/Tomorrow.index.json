@@ -1,0 +1,120 @@
+{
+	"ready": true,
+	"type": "font",
+	"name": "Tomorrow",
+	"description": "Font used for the website wordmark.",
+	"copyright": "The Tomorrow Project Authors",
+	"download": true,
+	"link": "https://github.com/MonicaRizzolli/Tomorrow",
+	"author": "Tony de Marco, Monica Rizzolli",
+	"files": [
+		{
+			"path": "Tomorrow/black-italic.woff2",
+			"size": 14528,
+			"format": "woff2",
+			"style": "Black Italic"
+		},
+		{
+			"path": "Tomorrow/black.woff2",
+			"size": 13748,
+			"format": "woff2",
+			"style": "Black"
+		},
+		{
+			"path": "Tomorrow/bold-italic.woff2",
+			"size": 15836,
+			"format": "woff2",
+			"style": "Bold Italic"
+		},
+		{
+			"path": "Tomorrow/bold.woff2",
+			"size": 15164,
+			"format": "woff2",
+			"style": "Bold"
+		},
+		{
+			"path": "Tomorrow/extra-bold-italic.woff2",
+			"size": 16960,
+			"format": "woff2",
+			"style": "ExtraBold Italic"
+		},
+		{
+			"path": "Tomorrow/extra-bold.woff2",
+			"size": 15952,
+			"format": "woff2",
+			"style": "ExtraBold"
+		},
+		{
+			"path": "Tomorrow/extra-light-italic.woff2",
+			"size": 16860,
+			"format": "woff2",
+			"style": "ExtraLight Italic"
+		},
+		{
+			"path": "Tomorrow/extra-light.woff2",
+			"size": 16056,
+			"format": "woff2",
+			"style": "ExtraLight"
+		},
+		{
+			"path": "Tomorrow/italic.woff2",
+			"size": 16808,
+			"format": "woff2",
+			"style": "Italic"
+		},
+		{
+			"path": "Tomorrow/light-italic.woff2",
+			"size": 16848,
+			"format": "woff2",
+			"style": "Light Italic"
+		},
+		{
+			"path": "Tomorrow/light.woff2",
+			"size": 16196,
+			"format": "woff2",
+			"style": "Light"
+		},
+		{
+			"path": "Tomorrow/medium-italic.woff2",
+			"size": 16404,
+			"format": "woff2",
+			"style": "Medium Italic"
+		},
+		{
+			"path": "Tomorrow/medium.woff2",
+			"size": 15572,
+			"format": "woff2",
+			"style": "Medium"
+		},
+		{
+			"path": "Tomorrow/regular.woff2",
+			"size": 15940,
+			"format": "woff2",
+			"style": "Regular"
+		},
+		{
+			"path": "Tomorrow/semi-bold-italic.woff2",
+			"size": 15912,
+			"format": "woff2",
+			"style": "SemiBold Italic"
+		},
+		{
+			"path": "Tomorrow/semi-bold.woff2",
+			"size": 16156,
+			"format": "woff2",
+			"style": "SemiBold"
+		},
+		{
+			"path": "Tomorrow/thin-italic.woff2",
+			"size": 16136,
+			"format": "woff2",
+			"style": "Thin Italic"
+		},
+		{
+			"path": "Tomorrow/thin.woff2",
+			"size": 15112,
+			"format": "woff2",
+			"style": "Thin"
+		}
+	]
+}
