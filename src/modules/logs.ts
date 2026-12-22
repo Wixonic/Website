@@ -96,11 +96,6 @@ const isPrivateOrLocalIp = (ip: string): boolean => {
 	return ip.startsWith("fc") || ip.startsWith("fd") || ip.startsWith("fe80:");
 };
 
-const codeToFlag = (code: string): string => {
-	if (code.length !== 2) return "";
-	return String.fromCodePoint(code.charCodeAt(0) + 127397, code.charCodeAt(1) + 127397);
-};
-
 const resolveCountry = async (logger: Logger, ip: string): Promise<string> => {
 	if (isPrivateOrLocalIp(ip)) return "Local";
 	if (isIP(ip) === 0) {
@@ -118,9 +113,7 @@ const resolveCountry = async (logger: Logger, ip: string): Promise<string> => {
 			return "Unknown";
 		}
 
-		const name = regionNames.of(code) ?? code;
-		const flag = codeToFlag(code);
-		return flag ? `${flag} ${name}` : name;
+		return regionNames.of(code) ?? code;
 	} catch (error) {
 		logger.debug(`Failed to look up IP "${ip}" in GeoIP database:`, error);
 		return "Unknown";
