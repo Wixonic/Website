@@ -1,6 +1,6 @@
 .license-grid {
 	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+	grid-template-columns: repeat(2, 1fr);
 	gap: 1rem;
 }
 
@@ -65,12 +65,19 @@
 	border-top: 1px solid hsla(var(--text), 0.1);
 
 	padding-top: 1.25rem;
+
+	transition: color 0.3s var(--default-transition-function);
+
+	cursor: pointer;
 }
 
-.license-callout p {
-	margin: 0;
+.license-callout:hover {
+	color: hsl(var(--text));
 }
 
-.license-callout a {
-	color: hsla(var(--text), 0.92);
+
+@media (max-width: 45rem) {
+	.license-grid {
+		grid-template-columns: 1fr;
+	}
 }

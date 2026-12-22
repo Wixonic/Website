@@ -39,8 +39,6 @@ main {
 }
 
 .license-subtitle {
-	max-width: 44rem;
-
 	color: hsla(var(--text), 0.65);
 	font-size: 0.95rem;
 	line-height: 1.6;
@@ -159,7 +157,7 @@ main {
 	padding-right: 0;
 }
 
-.summary-column + .summary-column {
+.summary-column+.summary-column {
 	border-left: 1px solid hsla(var(--text), 0.1);
 }
 
@@ -373,7 +371,7 @@ main {
 		padding: 1rem 0;
 	}
 
-	.summary-column + .summary-column {
+	.summary-column+.summary-column {
 		border-left: none;
 		border-top: 1px solid hsla(var(--text), 0.1);
 	}
