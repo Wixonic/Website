@@ -56,20 +56,30 @@ let nextId = 1;
 let geoIpReader: GeoIpReader | null = null;
 let geoIpLoaded = false;
 
-const loadGeoIp = async (): Promise<GeoIpReader | null> => {
+const loadGeoIp = async (logger: Logger): Promise<GeoIpReader | null> => {
 	if (geoIpLoaded) return geoIpReader;
 	geoIpLoaded = true;
 
 	const dbPath = secrets.logs.geoipPath;
-	if (!dbPath) return null;
+	if (!dbPath) {
+		logger.warn("GeoIP database path is not configured.");
+		return null;
+	}
 
 	try {
 		await access(dbPath);
+	} catch (error) {
+		logger.warn(`GeoIP database file not found or inaccessible at "${dbPath}":`, error);
+		return null;
+	}
+
+	try {
 		const moduleName = "maxmind";
 		const maxmind = await import(moduleName) as { open: (path: string) => Promise<GeoIpReader> };
 		geoIpReader = await maxmind.open(dbPath);
 		return geoIpReader;
-	} catch {
+	} catch (error) {
+		logger.warn(`Failed to load GeoIP database at "${dbPath}":`, error);
 		return null;
 	}
 };
@@ -89,21 +99,28 @@ const codeToFlag = (code: string): string => {
 	return String.fromCodePoint(code.charCodeAt(0) + 127397, code.charCodeAt(1) + 127397);
 };
 
-const resolveCountry = async (ip: string): Promise<string> => {
+const resolveCountry = async (logger: Logger, ip: string): Promise<string> => {
 	if (isPrivateOrLocalIp(ip)) return "Local";
-	if (isIP(ip) === 0) return "Unknown";
+	if (isIP(ip) === 0) {
+		logger.debug(`Could not resolve country for invalid IP "${ip}".`);
+		return "Unknown";
+	}
 
-	const reader = await loadGeoIp();
+	const reader = await loadGeoIp(logger);
 	if (!reader) return "Unknown";
 
 	try {
 		const code = reader.get(ip)?.country?.iso_code?.toUpperCase();
-		if (!code) return "Unknown";
+		if (!code) {
+			logger.debug(`IP "${ip}" not found in GeoIP database.`);
+			return "Unknown";
+		}
 
 		const name = regionNames.of(code) ?? code;
 		const flag = codeToFlag(code);
 		return flag ? `${flag} ${name}` : name;
-	} catch {
+	} catch (error) {
+		logger.debug(`Failed to look up IP "${ip}" in GeoIP database:`, error);
 		return "Unknown";
 	}
 };
@@ -212,11 +229,11 @@ const handleStream = (request: Request): Response => {
 	});
 };
 
-const handleView = async (request: Request): Promise<Response> => {
+const handleView = async (logger: Logger, request: Request): Promise<Response> => {
 	const ip = request.headers.get("x-client-ip") ?? "";
 	if (isViewRateLimited(ip)) return new Response(null, { status: 204 });
 
-	const country = await resolveCountry(ip);
+	const country = await resolveCountry(logger, ip);
 	pushLog("info", "Website", `New view from ${country}`);
 	return new Response(null, { status: 204 });
 };
@@ -249,12 +266,12 @@ export const handler: Handler = {
 	domain: config.isDevEnvironment ? "localhost:1200" : "server.wixonic.fr",
 	origin: "*",
 	path: "/logs/*",
-	handle: async (_logger: Logger, request: Request): Promise<Response> => {
+	handle: async (logger: Logger, request: Request): Promise<Response> => {
 		const url = new URL(request.url);
 		const pathname = url.pathname.endsWith("/") && url.pathname.length > 1 ? url.pathname.slice(0, -1) : url.pathname;
 
 		if (pathname === "/logs/stream" && request.method === "GET") return handleStream(request);
-		if (pathname === "/logs/view" && request.method === "POST") return handleView(request);
+		if (pathname === "/logs/view" && request.method === "POST") return handleView(logger, request);
 		if (pathname === "/logs/event" && request.method === "POST") return handleEvent(request);
 
 		return new Response("Not Found", { status: 404 });
