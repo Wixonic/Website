@@ -1,6 +1,8 @@
 import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
 import { access } from "node:fs/promises";
+import { createRequire } from "node:module";
 import { isIP } from "node:net";
+import { pathToFileURL } from "node:url";
 
 import { config } from "../../../Server/src/config.ts";
 import type { Handler, Logger } from "../../../Server/src/main.ts";
@@ -74,8 +76,8 @@ const loadGeoIp = async (logger: Logger): Promise<GeoIpReader | null> => {
 	}
 
 	try {
-		const moduleName = "maxmind";
-		const maxmind = await import(moduleName) as { open: (path: string) => Promise<GeoIpReader> };
+		const require = createRequire(new URL("../../../Server/src/main.ts", import.meta.url));
+		const maxmind = await import(pathToFileURL(require.resolve("maxmind")).href) as { open: (path: string) => Promise<GeoIpReader> };
 		geoIpReader = await maxmind.open(dbPath);
 		return geoIpReader;
 	} catch (error) {
