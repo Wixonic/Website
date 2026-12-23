@@ -147,6 +147,11 @@
 					"type": 301
 				},
 				{
+					"regex": "/matrix(?:.*)",
+					"destination": "https://matrix.to/#/@wixonic:flow.wixonic.fr",
+					"type": 301
+				},
+				{
 					"regex": "/osu(?:.*)",
 					"destination": "https://osu.ppy.sh/users/36630136",
 					"type": 301
