@@ -8,6 +8,7 @@ export const icons = {
 		github: null,
 		gravatar: null,
 		instagram: null,
+		matrix: null,
 		osu: null,
 		reddit: null,
 		tiktok: null,

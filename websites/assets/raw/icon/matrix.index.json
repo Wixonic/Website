@@ -1,0 +1,19 @@
+{
+	"ready": true,
+	"type": "image",
+	"name": "Matrix Icon",
+	"description": "Matrix Brand Icon",
+	"copyright": "The Matrix.org Foundation C.I.C.",
+	"download": false,
+	"link": "https://matrix.org/branding/",
+	"author": "The Matrix.org Foundation",
+	"files": [
+		{
+			"path": "matrix.svg",
+			"size": 1033,
+			"format": "svg",
+			"codec": "Scalable Vector Graphics",
+			"mime": "svg+xml"
+		}
+	]
+}
