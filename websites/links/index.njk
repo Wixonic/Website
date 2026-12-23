@@ -12,53 +12,68 @@ styles:
 
 </header>
 
-<main>
+<main class="links">
 
 	<h1 class="hidden">Links</h1>
 
-	<nav>
+	<nav class="featured-links" aria-label="Main links">
 
-		<a href="{{ path.root }}">
+		<div class="featured-card-wrapper">
 
-			<h2>Website</h2>
+			<a href="{{ path.root }}" class="featured-card featured-card--website unlink">
 
-			<p>Learn more about me, my art, my projects, my plans, and more!</p>
+				<!-- <img class="avatar-peek" src="" alt="" /> -->
+				<div class="avatar-peek avatar-peek--placeholder" aria-hidden="true">
+					<span>avatar peek</span>
+				</div>
 
-		</a>
+				<div class="featured-card-content">
+					<h2>Website</h2>
+					<p>Learn more about me, my art, my projects, my plans, and more!</p>
+				</div>
 
-		<a href="{{ path.flow }}">
+			</a>
 
-			<h2>FLow</h2>
+		</div>
 
-			<p>This is the paragraph describing FLow. Yeah I don't like lorem ipsum-ing everything lol.</p>
+		<div class="featured-card-wrapper">
 
-		</a>
+			<a href="{{ path.flow }}" class="featured-card featured-card--flow unlink">
 
-		<section class="simple-links">
+				<div class="featured-card-content">
+					<h2>FLow</h2>
+					<p>Matrix enhanced homeserver and client with extra features and an integrated Discord mirror.</p>
+				</div>
 
-			<div class="primary">
+			</a>
 
-				<a href="{{ path.links }}/youtube" class="icon button" data-icon="youtube" data-style="brand" title="YouTube Channel"></a>
-				<a href="{{ path.links }}/github" class="icon button" data-icon="github" data-style="brand" title="GitHub Account"></a>
-				<a href="{{ path.links }}/discord" class="icon button" data-icon="discord" data-style="brand" title="Discord Server"></a>
-				<a href="{{ path.links }}/instagram" class="icon button" data-icon="instagram" data-style="brand" title="Instagram Account"></a>
-
-			</div>
-
-			<div class="secondary">
-
-				<a href="{{ path.links }}/tiktok" class="icon button" data-icon="tiktok" data-style="brand" title="TikTok Channel"></a>
-				<a href="{{ path.links }}/twitch" class="icon button" data-icon="twitch" data-style="brand" title="Twitch Channel"></a>
-				<a href="{{ path.links }}/wakatime" class="icon button" data-icon="wakatime" data-style="brand" title="Wakatime Coding Statistics"></a>
-				<a href="{{ path.links }}/reddit" class="icon button" data-icon="reddit" data-style="brand" title="Reddit Account"></a>
-				<a href="{{ path.links }}/osu" class="icon button" data-icon="osu" data-style="brand" title="Osu! Player Profile"></a>
-				<a href="{{ path.links }}/gravatar" class="icon button" data-icon="gravatar" data-style="brand" title="Gravatar"></a>
-
-			</div>
-
-		</section>
+		</div>
 
 	</nav>
+
+	<section class="simple-links" aria-label="Social links">
+
+		<div class="primary">
+
+			<a href="{{ path.links }}/youtube" class="icon button" data-icon="youtube" data-style="brand" title="YouTube Channel"></a>
+			<a href="{{ path.links }}/github" class="icon button" data-icon="github" data-style="brand" title="GitHub Account"></a>
+			<a href="{{ path.links }}/matrix" class="icon button" data-icon="matrix" data-style="brand" title="Matrix (@wixonic:flow.wixonic.fr)"></a>
+			<a href="{{ path.links }}/instagram" class="icon button" data-icon="instagram" data-style="brand" title="Instagram Account"></a>
+
+		</div>
+
+		<div class="secondary">
+
+			<a href="{{ path.links }}/tiktok" class="icon button" data-icon="tiktok" data-style="brand" title="TikTok Channel"></a>
+			<a href="{{ path.links }}/twitch" class="icon button" data-icon="twitch" data-style="brand" title="Twitch Channel"></a>
+			<a href="{{ path.links }}/wakatime" class="icon button" data-icon="wakatime" data-style="brand" title="Wakatime Coding Statistics"></a>
+			<a href="{{ path.links }}/reddit" class="icon button" data-icon="reddit" data-style="brand" title="Reddit Account"></a>
+			<a href="{{ path.links }}/osu" class="icon button" data-icon="osu" data-style="brand" title="Osu! Player Profile"></a>
+			<a href="{{ path.links }}/gravatar" class="icon button" data-icon="gravatar" data-style="brand" title="Gravatar"></a>
+
+		</div>
+
+	</section>
 
 </main>
 
