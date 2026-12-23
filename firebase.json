@@ -112,31 +112,6 @@
 					"type": 301
 				},
 				{
-					"regex": "/discord/app(?:.*)",
-					"destination": "https://discord.com/discovery/applications/1481997058708865104",
-					"type": 301
-				},
-				{
-					"regex": "/discord(?:.*)",
-					"destination": "https://discord.gg/BcXFAVKJZQ",
-					"type": 301
-				},
-				{
-					"regex": "/help/discord(?:.*)",
-					"destination": "https://discord.gg/wVHSFqG85J",
-					"type": 301
-				},
-				{
-					"regex": "/help(?:.*)",
-					"destination": "https://wixonic.fr/contact",
-					"type": 301
-				},
-				{
-					"regex": "/funding/discord(?:.*)",
-					"destination": "https://discord.gg/2QB7QkPtrA",
-					"type": 301
-				},
-				{
 					"regex": "/funding/github(?:.*)",
 					"destination": "https://github.com/sponsors/Wixonic",
 					"type": 301
@@ -209,6 +184,21 @@
 				{
 					"regex": "/youtube(?:.*)",
 					"destination": "https://www.youtube.com/@Wixonic",
+					"type": 301
+				},
+				{
+					"regex": "/wixiland/discord(?:.*)",
+					"destination": "https://discord.gg/BcXFAVKJZQ",
+					"type": 301
+				},
+				{
+					"regex": "/wixiland/matrix(?:.*)",
+					"destination": "https://matrix.to/#/#wixiland:flow.wixonic.fr",
+					"type": 301
+				},
+				{
+					"regex": "/wixiland(?:.*)",
+					"destination": "https://flow.wixonic.fr/invite/#WixiLand",
 					"type": 301
 				}
 			],

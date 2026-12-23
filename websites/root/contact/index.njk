@@ -1,7 +1,7 @@
 ---
 layout: main.njk
 title: Contact | Wixonic
-description: Get in touch with Wixonic through various means including FLow, Discord, and email.
+description: Get in touch with Wixonic through FLow, WixiLand (FLow, Matrix, or Discord Mirror), or email.
 styles:
 - index.css
 ---
@@ -12,45 +12,69 @@ styles:
 
 </header>
 
-<main>
+<main class="contact">
 
-	<h1>Contact</h1>
+	<div class="contact-header">
 
-	<p class="subtext">Pick what fits your needs.</p>
+		<h1>Contact</h1>
 
-	<section class="card">
+		<p class="contact-intro">Pick what fits your needs.</p>
 
-		<h2>Realtime FLow Connection</h2>
+	</div>
 
-		<p class="subtext">Direct encrypted connection with <a href="{{ path.flow }}/user/@wixonic" target="_blank" rel="noopener noreferrer">@Wixonic</a> on <a href="{{ path.flow }}" target="_blank" rel="noopener noreferrer">FLow</a>, typically answered within minutes.</p>
+	<section class="contact-section contact-primary" aria-labelledby="contact-flow">
 
-		<iframe class="FLow" src="{{ path.flow }}/embeds/@wixonic/contact" title="FLow contact embed for @Wixonic" loading="lazy"></iframe>
+		<div class="section-heading">
+
+			<h2 id="contact-flow">FLow</h2>
+
+			<p>Direct encrypted connection with <a href="{{ path.flow }}/user/@wixonic" target="_blank" rel="noopener noreferrer">@Wixonic</a> on <a href="{{ path.flow }}" target="_blank" rel="noopener noreferrer">FLow</a>, typically answered within minutes if available.</p>
+
+		</div>
+
+		<iframe class="flow" src="{{ path.flow }}/embed/@Wixonic/contact" title="FLow contact embed for @Wixonic" loading="lazy"></iframe>
 
 	</section>
 
-	<section>
+	<section class="contact-section contact-primary" aria-labelledby="contact-wixiland">
 
-		<a class="card" href="{{ path.links }}/help/discord" target="_blank" rel="noopener noreferrer">
+		<div class="section-heading">
 
-			<h2>Discord</h2>
+			<h2 id="contact-wixiland">WixiLand</h2>
 
-			<p>Directly contact staff by creating a ticket in my Discord server, usually answered within a few hours.</p>
+			<p>Join the community space to chat or ask a question, available on FLow, Matrix, and as a Discord mirror.</p>
 
-		</a>
+		</div>
 
-		<a class="card" href="mailto:contact@wixonic.fr">
+		<div class="wixiland-actions">
+
+			<a class="button wixiland-flow" href="{{ path.links }}/wixiland" target="_blank" rel="noopener noreferrer">FLow</a>
+			<a class="button wixiland-matrix" href="{{ path.links }}/wixiland/matrix" target="_blank" rel="noopener noreferrer">Matrix</a>
+			<a class="button wixiland-discord" href="{{ path.links }}/wixiland/discord" target="_blank" rel="noopener noreferrer"><span class="icon" data-icon="discord" data-style="brand" aria-hidden="true"></span><span>Discord Mirror</span></a>
+
+		</div>
+
+	</section>
+
+	<section class="contact-section contact-secondary" aria-label="Email contacts">
+
+		<a class="contact-email unlink" href="mailto:contact@wixonic.fr">
 
 			<h2>Email</h2>
 
 			<p>General inquiries and non-urgent matters, expect a reply within a few days.</p>
 
+			<span class="contact-address">contact@wixonic.fr</span>
+
 		</a>
 
-		<a class="card" href="mailto:privacy@wixonic.fr">
+		<a class="contact-email unlink" href="mailto:privacy@wixonic.fr">
 
 			<h2>Privacy Inquiries</h2>
 
 			<p>For privacy-related matters exclusively. Expect a reply within a few days.</p>
+
+			<span class="contact-address">privacy@wixonic.fr</span>
 
 		</a>
 
