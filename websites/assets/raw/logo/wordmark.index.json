@@ -1,0 +1,18 @@
+{
+	"ready": true,
+	"type": "image",
+	"name": "Wordmark",
+	"description": "My wordmark",
+	"copyright": "Wixonic © 2026",
+	"download": true,
+	"author": "Wixonic",
+	"files": [
+		{
+			"path": "wordmark.svg",
+			"size": 608,
+			"format": "svg",
+			"codec": "Scalable Vector Graphics",
+			"mime": "svg+xml"
+		}
+	]
+}

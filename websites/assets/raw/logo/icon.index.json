@@ -1,0 +1,190 @@
+{
+	"ready": true,
+	"type": "image",
+	"name": "Logo",
+	"description": "My logo",
+	"copyright": "Wixonic © 2026",
+	"download": true,
+	"link": null,
+	"author": "Wixonic",
+	"files": [
+		{
+			"path": "32.png",
+			"width": 32,
+			"height": 32,
+			"size": 494,
+			"format": "png",
+			"codec": "PNG (Portable Network Graphics) image",
+			"mime": "png"
+		},
+		{
+			"path": "32.webp",
+			"width": 32,
+			"height": 32,
+			"size": 332,
+			"format": "webp",
+			"codec": "WebP",
+			"mime": "webp"
+		},
+		{
+			"path": "64.png",
+			"width": 64,
+			"height": 64,
+			"size": 1158,
+			"format": "png",
+			"codec": "PNG (Portable Network Graphics) image",
+			"mime": "png"
+		},
+		{
+			"path": "64.webp",
+			"width": 64,
+			"height": 64,
+			"size": 792,
+			"format": "webp",
+			"codec": "WebP",
+			"mime": "webp"
+		},
+		{
+			"path": "128.png",
+			"width": 128,
+			"height": 128,
+			"size": 2388,
+			"format": "png",
+			"codec": "PNG (Portable Network Graphics) image",
+			"mime": "png"
+		},
+		{
+			"path": "128.webp",
+			"width": 128,
+			"height": 128,
+			"size": 1702,
+			"format": "webp",
+			"codec": "WebP",
+			"mime": "webp"
+		},
+		{
+			"path": "256.png",
+			"width": 256,
+			"height": 256,
+			"size": 6043,
+			"format": "png",
+			"codec": "PNG (Portable Network Graphics) image",
+			"mime": "png"
+		},
+		{
+			"path": "256.webp",
+			"width": 256,
+			"height": 256,
+			"size": 3634,
+			"format": "webp",
+			"codec": "WebP",
+			"mime": "webp"
+		},
+		{
+			"path": "512.png",
+			"width": 512,
+			"height": 512,
+			"size": 14791,
+			"format": "png",
+			"codec": "PNG (Portable Network Graphics) image",
+			"mime": "png"
+		},
+		{
+			"path": "512.webp",
+			"width": 512,
+			"height": 512,
+			"size": 8284,
+			"format": "webp",
+			"codec": "WebP",
+			"mime": "webp"
+		},
+		{
+			"path": "1024.hdr.png",
+			"width": 1024,
+			"height": 1024,
+			"size": 294903,
+			"format": "png",
+			"codec": "PNG (Portable Network Graphics) image",
+			"mime": "png"
+		},
+		{
+			"path": "1024.png",
+			"width": 1024,
+			"height": 1024,
+			"size": 43668,
+			"format": "png",
+			"codec": "PNG (Portable Network Graphics) image",
+			"mime": "png"
+		},
+		{
+			"path": "1024.webp",
+			"width": 1024,
+			"height": 1024,
+			"size": 20808,
+			"format": "webp",
+			"codec": "WebP",
+			"mime": "webp"
+		},
+		{
+			"path": "2048.hdr.png",
+			"width": 2048,
+			"height": 2048,
+			"size": 1117674,
+			"format": "png",
+			"codec": "PNG (Portable Network Graphics) image",
+			"mime": "png"
+		},
+		{
+			"path": "2048.png",
+			"width": 2048,
+			"height": 2048,
+			"size": 130192,
+			"format": "png",
+			"codec": "PNG (Portable Network Graphics) image",
+			"mime": "png"
+		},
+		{
+			"path": "2048.webp",
+			"width": 2048,
+			"height": 2048,
+			"size": 48722,
+			"format": "webp",
+			"codec": "WebP",
+			"mime": "webp"
+		},
+		{
+			"path": "4096.hdr.png",
+			"width": 4096,
+			"height": 4096,
+			"size": 4279003,
+			"format": "png",
+			"codec": "PNG (Portable Network Graphics) image",
+			"mime": "png"
+		},
+		{
+			"path": "4096.png",
+			"width": 4096,
+			"height": 4096,
+			"size": 406804,
+			"format": "png",
+			"codec": "PNG (Portable Network Graphics) image",
+			"mime": "png"
+		},
+		{
+			"path": "4096.webp",
+			"width": 4096,
+			"height": 4096,
+			"size": 117782,
+			"format": "webp",
+			"codec": "WebP",
+			"mime": "webp"
+		},
+		{
+			"path": "icon.svg",
+			"size": 3849,
+			"format": "svg",
+			"codec": "Scalable Vector Graphics",
+			"mime": "svg+xml"
+		}
+	]
+}
