@@ -64,6 +64,22 @@
 			],
 			"rewrites": [
 				{
+					"source": "/embed",
+					"destination": "/embed/index.html"
+				},
+				{
+					"source": "/embed/**",
+					"destination": "/embed/index.html"
+				},
+				{
+					"source": "/user",
+					"destination": "/user/index.html"
+				},
+				{
+					"source": "/user/**",
+					"destination": "/user/index.html"
+				},
+				{
 					"source": "**",
 					"destination": "/index.html"
 				}
@@ -244,6 +260,32 @@
 						{
 							"key": "Cache-Control",
 							"value": "max-age=7200, must-revalidate"
+						}
+					]
+				}
+			]
+		},
+		{
+			"target": "flow-id",
+			"public": "./build/flow-id",
+			"ignore": [
+				".DS_Store"
+			],
+			"headers": [
+				{
+					"source": "**",
+					"headers": [
+						{
+							"key": "Cache-Control",
+							"value": "max-age=7200, must-revalidate"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "no-referrer"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
 						}
 					]
 				}

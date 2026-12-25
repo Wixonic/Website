@@ -21,8 +21,12 @@
 
 		<meta rel="canonical" href="{{ (canonical or url or path.root) | escape }}" />
 
+		{% if product == "flow" %}
+		<link rel="icon" type="image/svg+xml" href="{{ path.flow }}/app/assets/logo.svg" />
+		{% else %}
 		<link rel="icon" sizes="16x16 32x32 48x48 64x64 256x256" href="{{ path.assets }}/raw/logo/icon.ico" />
 		<link rel="apple-touch-icon-precomposed" href="{{ path.assets }}/raw/logo/256.webp" />
+		{% endif %}
 
 		{% if image %}
 		<meta property="og:image" content="{{ image | escape }}" />

@@ -3,6 +3,7 @@
 		"serve": "clear; npm run testbuild && firebase emulators:start --only hosting",
 		"prepublish": "clear; npm run build",
 		"publish": "clear; firebase deploy",
+		"publish:flow": "clear; npm run build && firebase deploy --only hosting:flow,hosting:flow-id",
 		"build": "clear; rm -rf build/; npx @11ty/eleventy",
 		"testbuild": "dev=true clear=true npm run build"
 	},

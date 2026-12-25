@@ -11,6 +11,9 @@
 				"flow": [
 					"flow-wixonic-v5-website"
 				],
+				"flow-id": [
+					"flow-id-wixonic-v5-website"
+				],
 				"links": [
 					"redirects-wixonic-v5-website"
 				],

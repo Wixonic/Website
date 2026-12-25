@@ -122,6 +122,7 @@ export default (config) => {
 		flow: "http://127.0.0.1:2011",
 		links: "http://127.0.0.1:2012",
 		status: "http://127.0.0.1:2013",
+		id: "http://127.0.0.1:2014",
 
 		server: {
 			default: "http://127.0.0.1:1200",
@@ -133,6 +134,7 @@ export default (config) => {
 		flow: "https://flow.wixonic.fr",
 		links: "https://go.wixonic.fr",
 		status: "https://status.wixonic.fr",
+		id: "https://id.flow.wixonic.fr",
 
 		server: {
 			default: "https://server.wixonic.fr",
@@ -215,13 +217,18 @@ export default (config) => {
 			if (siteEntryPoints.length > 0) {
 				await esbuild.build({
 					...esbuildOptions,
-					// FLow imports npm packages (matrix-js-sdk): bare specifiers cannot be served unbundled in clear mode, always bundle it.
-					...(siteName === "flow" ? { bundle: true } : {}),
+					// FLow imports npm packages and sources outside the site directory: they cannot be served unbundled in clear mode, always bundle them.
+					...(siteName === "flow" || siteName === "flow-id" ? { bundle: true } : {}),
 					entryPoints: siteEntryPoints,
 					outdir: `build/${siteName}`,
 					outbase: siteDirectory
 				});
 			}
+		}
+
+		if (!isEmulator && !isClear) {
+			await fsp.rm("build/flow/embeds/data.js", { force: true });
+			await fsp.rm("build/flow/embeds/data.js.map", { force: true });
 		}
 
 		await esbuild.build({
