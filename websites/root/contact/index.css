@@ -84,10 +84,6 @@
 	padding: 0.7rem 1.25rem;
 }
 
-.wixiland-actions .button:hover {
-	transform: none;
-}
-
 .wixiland-actions .icon {
 	display: inline-flex;
 	align-items: center;

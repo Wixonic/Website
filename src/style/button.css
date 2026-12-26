@@ -19,7 +19,7 @@ button,
 
 	cursor: pointer;
 
-	transition: background 0.15s var(--default-transition-function), color 0.15s var(--default-transition-function), border-color 0.15s var(--default-transition-function), transform 0.2s var(--default-transition-function);
+	transition: background 0.15s var(--default-transition-function), color 0.15s var(--default-transition-function), border-color 0.15s var(--default-transition-function);
 }
 
 button:hover,
@@ -46,6 +46,4 @@ button:hover,
 	color: hsl(var(--theme));
 
 	border-color: hsl(var(--theme));
-
-	transform: scale(1.05);
 }

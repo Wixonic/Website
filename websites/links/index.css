@@ -179,8 +179,6 @@ img.avatar-peek {
 
 .simple-links .button:hover,
 .simple-links .button:focus-visible {
-	/* Override the global .button:hover scale(1.05) from src/style/button.css */
-	transform: none;
 	border-color: hsla(var(--text), 0.55);
 }
 
