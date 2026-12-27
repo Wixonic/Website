@@ -1,0 +1,39 @@
+{
+	"ready": true,
+	"type": "image",
+	"name": "Avatar Peek",
+	"description": "My avatar peeking over the Website card.",
+	"copyright": "Wixonic © 2026",
+	"download": true,
+	"link": null,
+	"author": "Wixonic",
+	"files": [
+		{
+			"path": "512.hdr.png",
+			"width": 512,
+			"height": 512,
+			"size": 200741,
+			"format": "png",
+			"codec": "PNG (Portable Network Graphics) image",
+			"mime": "png"
+		},
+		{
+			"path": "512.png",
+			"width": 512,
+			"height": 512,
+			"size": 43510,
+			"format": "png",
+			"codec": "PNG (Portable Network Graphics) image",
+			"mime": "png"
+		},
+		{
+			"path": "512.webp",
+			"width": 512,
+			"height": 512,
+			"size": 26352,
+			"format": "webp",
+			"codec": "WebP",
+			"mime": "webp"
+		}
+	]
+}

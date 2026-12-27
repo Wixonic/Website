@@ -22,10 +22,11 @@ styles:
 
 			<a href="{{ path.root }}" class="featured-card featured-card--website unlink">
 
-				<!-- <img class="avatar-peek" src="" alt="" /> -->
-				<div class="avatar-peek avatar-peek--placeholder" aria-hidden="true">
-					<span>avatar peek</span>
-				</div>
+				<picture>
+					<source srcset="{{ path.assets }}/raw/avatar/512.hdr.png" type="image/png" media="(dynamic-range: high)" />
+					<source srcset="{{ path.assets }}/raw/avatar/512.webp" type="image/webp" />
+					<img class="avatar-peek" src="{{ path.assets }}/raw/avatar/512.png" alt="" />
+				</picture>
 
 				<div class="featured-card-content">
 					<h2>Website</h2>

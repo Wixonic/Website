@@ -1,4 +1,7 @@
 {
+	"/avatar/512.hdr.png": "/raw/avatar/peek.index.json",
+	"/avatar/512.png": "/raw/avatar/peek.index.json",
+	"/avatar/512.webp": "/raw/avatar/peek.index.json",
 	"/font/OpenSans/italic.woff2": "/raw/font/OpenSans.index.json",
 	"/font/OpenSans/regular.woff2": "/raw/font/OpenSans.index.json",
 	"/font/Tomorrow/black-italic.woff2": "/raw/font/Tomorrow.index.json",
