@@ -12,7 +12,7 @@
 			"path": "512.hdr.png",
 			"width": 512,
 			"height": 512,
-			"size": 200741,
+			"size": 250935,
 			"format": "png",
 			"codec": "PNG (Portable Network Graphics) image",
 			"mime": "png"
@@ -21,7 +21,7 @@
 			"path": "512.png",
 			"width": 512,
 			"height": 512,
-			"size": 43510,
+			"size": 36422,
 			"format": "png",
 			"codec": "PNG (Portable Network Graphics) image",
 			"mime": "png"
@@ -30,7 +30,7 @@
 			"path": "512.webp",
 			"width": 512,
 			"height": 512,
-			"size": 26352,
+			"size": 22402,
 			"format": "webp",
 			"codec": "WebP",
 			"mime": "webp"
